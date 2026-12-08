@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 862 562" width="862" role="img" aria-label="phish_triage.py scoring a sample phishing email: verdict, signals and defanged IOCs">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<rect width="100%" height="32" rx="10" fill="#161b22"/><rect y="20" width="100%" height="12" fill="#161b22"/>
+<circle cx="20" cy="16" r="6" fill="#ff5f56"/><circle cx="40" cy="16" r="6" fill="#ffbd2e"/><circle cx="60" cy="16" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" xml:space="preserve">
+<text x="18" y="57" fill="#e6edf3" font-weight="bold">$ python3 scripts/phish_triage.py examples/phish-sample.eml</text>
+<text x="18" y="77" fill="#ff7b72" font-weight="bold">VERDICT: likely phishing  (score 100/100)</text>
+<text x="18" y="97" fill="#e6edf3">From:    PayPal Security &lt;service@paypa1-secure.com&gt;</text>
+<text x="18" y="117" fill="#e6edf3">Subject: Action required: your account has been suspended</text>
+<text x="18" y="157" fill="#79c0ff">Signals:</text>
+<text x="18" y="177" fill="#ff7b72">  [!] SPF fail: SPF authentication returned fail for the sender</text>
+<text x="18" y="197" fill="#ff7b72">  [!] DMARC fail: DMARC authentication returned fail for the sender</text>
+<text x="18" y="217" fill="#ff7b72">  [!] Brand impersonation in display name: Display name mentions "paypal" but sender domain is</text>
+<text x="18" y="237" fill="#e6edf3">      paypa1-secure.com</text>
+<text x="18" y="257" fill="#ff7b72">  [!] Urgency / lure language: Phrases: account has been suspended, action required, unusual activity,</text>
+<text x="18" y="277" fill="#e6edf3">      verify your identity, within 24 hours</text>
+<text x="18" y="297" fill="#ff7b72">  [!] Suspicious link: hxxp://185[.]220[.]101[.]47/paypal/login/verify[.]php — points at a raw IP</text>
+<text x="18" y="317" fill="#e6edf3">      address; path looks like a credential page</text>
+<text x="18" y="337" fill="#ff7b72">  [!] Link text disguises destination: Link says "www.paypal.com" but goes to 185[.]220[.]101[.]47</text>
+<text x="18" y="357" fill="#ff7b72">  [!] Reply-To differs from From: From is @paypa1-secure.com but replies go to @mail.ru</text>
+<text x="18" y="377" fill="#e3b341">  [*] Suspicious link: hxxps://www[.]paypal[.]com/account — path looks like a credential page</text>
+<text x="18" y="397" fill="#e3b341">  [*] Return-Path differs from From: From @paypa1-secure.com, envelope sender @mail-paypa1-secure.com</text>
+<text x="18" y="437" fill="#79c0ff">IOCs (defanged):</text>
+<text x="18" y="457" fill="#e6edf3">  sender domain: paypa1-secure.com</text>
+<text x="18" y="477" fill="#79c0ff">  urls:</text>
+<text x="18" y="497" fill="#e6edf3">    hxxp://185[.]220[.]101[.]47/paypal/login/verify[.]php</text>
+<text x="18" y="517" fill="#e6edf3">    hxxps://www[.]paypal[.]com/account</text>
+<text x="18" y="537" fill="#e6edf3">  originating ip: 185[.]220[.]101[.]47</text>
+</g></svg>

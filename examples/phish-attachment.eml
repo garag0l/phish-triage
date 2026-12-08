@@ -1,0 +1,21 @@
+Return-Path: <billing@invoices-dhl-express.com>
+Received: from unknown (91.210.149.12) by mx.example.com with ESMTP; Tue, 08 Dec 2026 07:02:10 -0600
+Authentication-Results: mx.example.com; spf=softfail; dkim=none; dmarc=none
+From: "DHL Billing" <billing@dhl-express-invoices.com>
+To: ap@example.com
+Subject: Invoice attached - final notice
+Date: Tue, 08 Dec 2026 07:02:00 -0600
+Content-Type: multipart/mixed; boundary="b1"
+MIME-Version: 1.0
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+
+Please see the attached invoice. Payment is required immediately.
+--b1
+Content-Type: application/octet-stream; name="invoice.pdf.exe"
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAAIAA==
+--b1--
