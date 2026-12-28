@@ -1,16 +1,21 @@
 # Phish Triage
 
-**Forward it a suspect email, get back a verdict, the exact signals behind it, and the IOCs — defanged and ready for a ticket. Offline, no clicking, no network calls.**
+Is this email phishing? Get a verdict, the signals behind it, and defanged IOCs ready for a ticket. Offline, and it never opens a link.
 
-[![CI](https://github.com/garag0l/phish-triage/actions/workflows/ci.yml/badge.svg)](https://github.com/garag0l/phish-triage/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Works with Claude Code](https://img.shields.io/badge/works%20with-Claude%20Code-d97757)](https://claude.com/claude-code)
-[![Works with Claude.app](https://img.shields.io/badge/works%20with-Claude.app-d97757)](https://claude.ai)
-[![GitHub stars](https://img.shields.io/github/stars/garag0l/phish-triage?style=flat)](https://github.com/garag0l/phish-triage/stargazers)
+[![CI](https://github.com/garag0l/phish-triage/actions/workflows/ci.yml/badge.svg)](https://github.com/garag0l/phish-triage/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-dark.svg">
+  <img src="docs/readme-light.svg" width="760" alt="A link that says www.paypal.com and goes to a raw IP address, from a sender domain spelled with a digit one. Verdict: likely phishing">
+</picture>
+
+```bash
+npx skills add garag0l/phish-triage
+```
+
+That adds it to Claude Code and other coding agents as a skill. [Other ways to install](#install)
 
 A Claude skill for the "is this phishing?" moment. It reads the raw message, checks the signals a SOC analyst checks by hand, and lays them out with the evidence — so you decide, and have something to paste into a ticket.
-
-![phish_triage.py scoring a sample phishing email](docs/demo.svg)
 
 ## Why this exists
 
@@ -96,6 +101,14 @@ This analyzes mail you are authorized to review. It makes **no network connectio
 ## Contributing
 
 Issues and pull requests welcome: a signal it misses, a false positive on a legitimate sender, a brand or shortener to add. Keep the script standard-library-only and offline.
+
+## More from Murat Bekgi
+
+- [sigma-rule-writer](https://github.com/garag0l/sigma-rule-writer): plain English to Sigma rule
+- [agent-cred-audit](https://github.com/garag0l/agent-cred-audit): credentials on a dev machine
+- [jwt-security-tester](https://github.com/garag0l/jwt-security-tester): JWT weaknesses
+
+I'm a penetration tester and write about security at [muratbekgi.com](https://muratbekgi.com).
 
 ## License
 
